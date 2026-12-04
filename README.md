@@ -1,4 +1,30 @@
-# pip install python-docx
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Diente de León</title>
+</head>
+<body style="text-align:center; font-family: Arial; background-color: #fffbe6;">
+
+  <h1 style="color: green;">EL DIENTE DE LEÓN</h1>
+  <p><b>Taraxacum officinale</b> - La planta que todos pisan y pocos conocen</p>
+
+  <!-- AQUÍ VA TU IMAGEN -->
+  <!-- Guarda la imagen que te hice con el nombre diente-de-leon.jpg -->
+  <img src="diente-de-leon.jpg" alt="Diente de león" width="400">
+
+  <h2>¿Qué es?</h2>
+  <p>Es una planta silvestre de flor amarilla que ayuda a la digestión y a limpiar el cuerpo.</p>
+
+  <h2>Beneficios</h2>
+  <p>✔ Ayuda al hígado ✔ Mejora la digestión ✔ Tiene mucha vitamina C</p>
+
+  <h3 style="color: green; font-style: italic;">
+    "Hasta la planta más pequeña puede tener un gran poder para cuidar nuestra salud."
+  </h3>
+
+</body>
+</html>
 from docx import Document
 from docx.shared import Pt, Inches, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
